@@ -1,0 +1,6 @@
+{
+  "name": "BootForge",
+  "description": "Rufus-style bootable USB creator and configurator with MBR/GPT partition options, real ISO inspection, MD5/SHA-1/SHA-256 checksum verification, autounattend.xml generation, and CLI script export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
